@@ -21,9 +21,6 @@ Onde eu quero estar daqui a alguns anos ?
 - Meu objetivo é atuar na área de TI. Estou me preparando para me tornar uma profissional versátil, e esse estágio representa uma grande oportunidade, e aprender na prática e contribuir com o que já venho estudando.  
 - Minha experiência anterior foi como Design e Gerente Comercial de Vendas Eletrônicas, onde desenvolvi habilidades de comunicação, organização e responsabilidade. Por motivos de saúde precisei me desligar, mas hoje estou bem, focada nos estudos e pronta pra um novo desafio.  
   
-### Porque me desliguei do antigo emprego   
-- Me desliguei do meu último trabalho por questões de saúde que exigiam atenção naquele momento. Felizmente, já estou recuperada e pronta para ficar totalmente nos meus estudos e na área de TI, que é o que realmente quero construir daqui para a frente.  
-  
 ### Perfil que se enquadra com vaga   
 - Acredito que meu perfil se encaixa bem na vaga porque estou em formação técnica na área de TI, sou muito interessada no assunto, tenho facilidade com tecnologia e já tive algum contato com ferramentas e conceitos usados no dia a dia da área.  
   
